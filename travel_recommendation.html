@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TravelExplore | Home</title>
+    <link rel="stylesheet" href="travel_recommendation.css" />
+    <script defer src="travel_recommendation.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="travel_recommendation.html">✦ TravelExplore</a>
+      <nav>
+        <a href="travel_recommendation.html">Home</a
+        ><a href="about_us.html">About Us</a
+        ><a href="contact_us.html">Contact Us</a>
+      </nav>
+      <form id="searchForm" class="search">
+        <input
+          id="keyword"
+          aria-label="Search destinations"
+          placeholder="Beach, temple, country..."
+        /><button type="submit">Search</button
+        ><button type="button" id="clear">Clear</button>
+      </form>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <small>YOUR NEXT ADVENTURE STARTS HERE</small>
+          <h1>Explore.<br />Discover.<br />Experience.</h1>
+          <p>
+            Discover extraordinary destinations, immerse yourself in new
+            cultures and create unforgettable memories around the world.
+          </p>
+          <button id="book">Book Now</button>
+          <aside>
+            <a href="https://www.instagram.com/">Instagram</a> ·
+            <a href="https://www.facebook.com/">Facebook</a>
+          </aside>
+        </div>
+        <section id="resultsPanel" hidden>
+          <h2 id="resultTitle">Recommendations</h2>
+          <p id="status" role="status"></p>
+          <div id="results"></div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
